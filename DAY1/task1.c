@@ -12,4 +12,5 @@ scanf("%d",&age);
 printf("%s\n" , name);
 printf("%c\n",grade);
 printf("%d\n",age);
+
 }
